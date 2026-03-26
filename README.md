@@ -1,6 +1,6 @@
 <div align="center">
 
-<img alt="logo" src="https://raw.githubusercontent.com/mehdi1-T/ZENE-vscode-Theme/main/static/logo.jpg" width="140">
+<img alt="logo" src="https://raw.githubusercontent.com/Mehdi-Talalha/Zene-Theme/main/static/logo.jpg" width="140">
 
 # zene Theme
 
@@ -10,14 +10,14 @@ A minimal theme for VS Code that comes in dark and light.
 
 **Zene Dark Theme**
 
-![preview-dark](https://raw.githubusercontent.com/mehdi1-T/ZENE-vscode-Theme/main/static/zene-dark-theme.png)
+![preview-dark](https://raw.githubusercontent.com/Mehdi-Talalha/Zene-Theme/main/static/zene-dark-theme.png)
 
 <br>
 <br>
 
 **Zene Light Theme**
 
-![preview-light](https://raw.githubusercontent.com/mehdi1-T/ZENE-vscode-Theme/main/static/zene-light-theme.png)
+![preview-light](https://raw.githubusercontent.com/Mehdi-Talalha/Zene-Theme/main/static/zene-light-theme.png)
 
 </div>
 
@@ -35,5 +35,5 @@ code --install-extension MehdiTalalha.zene-theme
 ```
 
 ## 👨‍💻 Authors
-Authored by [Mehdi Talalha](https://instagram.com/ska_zene)
+by **[Mehdi Talalha](https://instagram.com/ska_zene)**
 

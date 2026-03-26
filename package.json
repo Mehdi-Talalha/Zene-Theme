@@ -28,10 +28,10 @@
   "icon": "static/logo.jpg",
   "repository": {
     "type": "git",
-    "url": "https://github.com/mehdi1-T/ZENE-vscode-Theme.git"
+    "url": "https://github.com/Mehdi-Talalha/Zene-Theme.git"
   },
   "bugs": {
-    "url": "https://github.com/mehdi1-T/ZENE-vscode-Theme/issues",
+    "url": "https://github.com/Mehdi-Talalha/Zene-Theme/issues",
     "email": "mehditalalha29@gmail.com"
   },
   "contributes": {
@@ -66,7 +66,7 @@
     }
   },
   "vsce": {
-    "baseContentUrl": "https://github.com/mehdi1-T/ZENE-vscode-Theme"
+    "baseContentUrl": "https://github.com/Mehdi-Talalha/Zene-Theme"
   },
   "main": "./out/extension.js",
   "activationEvents": [
